@@ -1,0 +1,97 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 20px;
+  background-color: #ffeef5; /* fondo rosita suave */
+  color: #4a2c2a; /* tono marrón suave para contraste */
+}
+
+/* Encabezados */
+h1, h2 {
+  color: #d63384; /* rosa fuerte */
+  text-align: center;
+}
+
+/* Menú principal */
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+ul li {
+  margin: 15px;
+  text-align: center;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #b03060; /* rosa oscuro */
+  font-weight: bold;
+}
+
+ul li img {
+  display: block;
+  margin: 0 auto 10px;
+  border-radius: 12px;
+  border: 3px solid #f8c8dc; /* borde rosita */
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+ul li img:hover {
+  transform: scale(1.05);
+  border-color: #d63384; /* rosa fuerte al pasar el mouse */
+}
+
+/* Formularios */
+form {
+  margin: 20px auto;
+  max-width: 320px;
+  padding: 20px;
+  border: 2px solid #f8c8dc;
+  border-radius: 12px;
+  background-color: #fff0f6; /* fondo rosita claro */
+  box-shadow: 0 4px 8px rgba(214, 51, 132, 0.2);
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #b03060;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #f8c8dc;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  background-color: #d63384; /* rosa fuerte */
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background-color: #b03060; /* rosa oscuro */
+}
+
+/* Resultados */
+p#mensaje, p#resultado {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #d63384; /* rosa fuerte */
+}
+
